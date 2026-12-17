@@ -7,7 +7,6 @@
 
 [![Version](https://img.shields.io/badge/version-v2.4.0-0891b2?style=for-the-badge)](https://github.com/Ritamanya/PhotonMD/releases)
 [![Engine](https://img.shields.io/badge/engine-Vanilla%20JS-f59e0b?style=for-the-badge&logo=javascript&logoColor=white)](#under-the-hood)
-[![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-0f172a?style=for-the-badge&logo=electron&logoColor=22d3ee)](#installation)
 [![License](https://img.shields.io/badge/license-MIT-10b981?style=for-the-badge)](LICENSE)
 
 *Write notes, plot functions, sketch diagrams, render charts, and export publication-grade A4 PDFs — all in plain `.md` files with **zero plugins**.*
