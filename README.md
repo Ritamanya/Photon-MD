@@ -77,7 +77,6 @@ data: 95, 95, 90, 95, 90
 
 #### 3. Mermaid Diagrams (` ```mermaid `)
 Flowcharts, sequence diagrams, and architecture graphs rendered natively with theme support.
-````markdown
 ```mermaid
 flowchart LR
     A[Typed Markdown] --> B{Block Scanner}
